@@ -1,0 +1,9 @@
+Tanger 1200
+Casablanca 2500
+Rabat 800
+Tanger 1500
+Casablanca 1000
+Rabat 700
+Tanger 300
+Marrakech 2000
+Marrakech 500
