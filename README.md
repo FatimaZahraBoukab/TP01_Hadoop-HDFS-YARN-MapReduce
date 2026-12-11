@@ -2,7 +2,6 @@
 
 Analyse distribuée des transactions commerciales d'une entreprise marocaine avec **Hadoop 3.3.6** et **Hadoop Streaming** (Python 3).
 
-> Module **Big Data & Clusters Distribués** (Pr. Hassan ZILI), Master Security IT & Big Data (SITBD), FST Tanger, Université Abdelmalek Essaâdi.
 
 ## Objectif
 
